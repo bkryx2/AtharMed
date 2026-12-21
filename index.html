@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#081D29">
+<meta name="description" content="حمّل تطبيق أثر ميد — محاكي الامتحان الوطني الطبي الموحد — على أندرويد أو ويندوز أو آيفون.">
+<title>أثر ميد | تحميل التطبيق</title>
+<link rel="icon" href="assets/icon-512.png">
+<style>
+  :root{
+    --bg:#081D29; --bg2:#0d2a3d; --card:#ffffff; --ink:#10222e; --muted:#5b6b76;
+    --gold:#D4A437; --gold-dark:#b8892b; --line:#e3e9ed; --warn-bg:#fff8e6; --warn-line:#ecd28a;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+    background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 340px,#eef3f6 340px,#eef3f6 100%);
+    line-height:1.7;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:28px 16px 48px}
+  header{text-align:center;color:#fff;padding:8px 0 26px}
+  header img{width:104px;height:104px;border-radius:24px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+  h1{margin:14px 0 2px;font-size:2rem;line-height:1.3}
+  .tagline{margin:0;color:#cfe0ea;font-size:1.02rem}
+  .version{
+    display:inline-block;margin-top:12px;padding:2px 14px;border:1px solid rgba(212,164,55,.65);
+    border-radius:999px;color:#f0d48a;font-size:.9rem;
+  }
+  .cards{display:grid;grid-template-columns:1fr;gap:16px}
+  @media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 18px;box-shadow:0 6px 20px rgba(8,29,41,.08);
+    display:flex;flex-direction:column;
+  }
+  .card h2{margin:0 0 2px;font-size:1.25rem}
+  .meta{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+  .btn{
+    display:block;text-align:center;text-decoration:none;font-weight:700;font-size:1.05rem;
+    background:var(--gold);color:#231a04;border-radius:12px;padding:13px 16px;margin-bottom:14px;
+    transition:background .15s ease;
+  }
+  .btn:hover,.btn:focus{background:var(--gold-dark);color:#fff}
+  .btn[aria-disabled="true"]{opacity:.55;pointer-events:none}
+  .card ol{margin:0;padding-inline-start:1.25rem;font-size:.95rem;color:#33454f}
+  .card li{margin-bottom:6px}
+  .note{
+    background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:var(--radius);
+    padding:16px 20px;margin-top:16px;font-size:.97rem;
+  }
+  .note h2{margin:0 0 6px;font-size:1.1rem}
+  .note ul{margin:0;padding-inline-start:1.25rem}
+  .note li{margin-bottom:5px}
+  footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:26px}
+  .status{text-align:center;color:#f0d48a;font-size:.9rem;min-height:1.4em;margin:10px 0 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="assets/icon-512.png" alt="شعار أثر ميد">
+    <h1>أثر ميد</h1>
+    <p class="tagline">محاكي الامتحان الوطني الطبي الموحد — اختبر معرفتك، اكتشف فجواتك، اصنع أثرك.</p>
+    <span class="version">الإصدار 1.4.0</span>
+    <p class="status" id="linkStatus"></p>
+  </header>
+
+  <main class="cards">
+    <section class="card" aria-labelledby="androidTitle">
+      <h2 id="androidTitle">📱 أندرويد</h2>
+      <p class="meta">أندرويد 8.0 وفوق · حجم الملف حوالي 12.7 ميغابايت · يعمل دون إنترنت</p>
+      <a class="btn" id="androidBtn" href="#" rel="noopener">تحميل نسخة الأندرويد</a>
+      <ol>
+        <li>نزّل الملف، وافتحه من تطبيق «الملفات» بجهازك.</li>
+        <li>إذا طلب السماح بالتثبيت من مصادر غير معروفة، اسمح له — هذا طبيعي لأن التطبيق ليس من متجر Play.</li>
+        <li>إذا ظهرت رسالة حظر من Play Protect، اضغط «المزيد من التفاصيل» ثم «التثبيت على أي حال».</li>
+        <li>بعد التثبيت يظهر التطبيق باسم «أثر ميد».</li>
+      </ol>
+    </section>
+
+    <section class="card" aria-labelledby="windowsTitle">
+      <h2 id="windowsTitle">💻 ويندوز</h2>
+      <p class="meta">ويندوز 64-بت · حجم الملف حوالي 86.6 ميغابايت · يعمل دون تثبيت ودون إنترنت</p>
+      <a class="btn" id="windowsBtn" href="#" rel="noopener">تحميل نسخة الويندوز</a>
+      <ol>
+        <li>نزّل الملف وشغّله مباشرة، لا يحتاج إلى تثبيت.</li>
+        <li>إذا ظهرت شاشة SmartScreen، اختر «More info» ثم «Run anyway».</li>
+        <li>تقدمك يُحفظ على جهازك مهما كان مكان تشغيل الملف.</li>
+      </ol>
+    </section>
+
+    <section class="card" aria-labelledby="iphoneTitle">
+      <h2 id="iphoneTitle">🍎 آيفون</h2>
+      <p class="meta">يُضاف إلى الشاشة الرئيسية من Safari · أول تحميل حوالي 23 ميغابايت، ثم يعمل دون إنترنت</p>
+      <a class="btn" href="./iphone/">فتح نسخة الآيفون</a>
+      <ol>
+        <li>افتح الرابط من متصفح Safari حصراً، وانتظر اكتمال أول تحميل.</li>
+        <li>اضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية».</li>
+        <li>افتح التطبيق بعدها من أيقونته على الشاشة الرئيسية، وليس من تبويب Safari.</li>
+        <li>بعد أول فتح كامل يعمل دون إنترنت.</li>
+      </ol>
+    </section>
+  </main>
+
+  <section class="note" aria-labelledby="progressTitle">
+    <h2 id="progressTitle">⚠️ حفظ التقدم — مهم</h2>
+    <ul>
+      <li>تقدمك يُحفظ داخل التطبيق على جهازك ويبقى بعد إغلاقه وفتحه من جديد.</li>
+      <li>لا تحذف التطبيق ولا تمسح بياناته من الإعدادات، لأن ذلك يمحو تقدمك. وعلى الآيفون لا تحذف أيقونته من الشاشة الرئيسية.</li>
+      <li>التقدم لا يتزامن بين الجوال والكمبيوتر. لنقله، صدّر نسخة احتياطية من التطبيق الأول واستوردها في الثاني.</li>
+      <li>على الآيفون، تقدم نسخة الشاشة الرئيسية منفصل عن تقدم فتح الرابط في تبويب Safari، فاستخدم الأيقونة دائماً.</li>
+      <li>هذا الإصدار يعتمد محتوى وواجهة النسخة الأولى. إذا كنت على 1.2.0 وحدّثت فوقها، يبقى تقدمك كما هو. أما تقدم 1.3.0 فلا ينتقل تلقائياً إلى هذا الإصدار لأنه محفوظ بطريقة مختلفة.</li>
+    </ul>
+  </section>
+
+  <footer>أثر ميد — الإصدار 1.4.0 · بالتوفيق 🌿</footer>
+</div>
+
+<script>
+  // ===== إعداد يدوي اختياري =====
+  // إذا لم تُستنتج روابط التحميل تلقائياً من عنوان GitHub Pages،
+  // املأ اسم المستخدم واسم المستودع هنا، مثال:
+  // var CONFIG = { owner: "username", repo: "athar-med" };
+  var CONFIG = { owner: "", repo: "" };
+
+  (function () {
+    function deriveOwnerRepo() {
+      if (CONFIG.owner && CONFIG.repo) return CONFIG;
+      var host = window.location.hostname; // username.github.io
+      if (!/\.github\.io$/i.test(host)) return null;
+      var owner = host.replace(/\.github\.io$/i, "");
+      var segments = window.location.pathname.split("/").filter(Boolean);
+      // صفحة مشروع: username.github.io/repo/  ← أول مقطع هو اسم المستودع
+      // صفحة مستخدم: username.github.io/      ← المستودع هو username.github.io
+      var repo = segments.length ? segments[0] : owner + ".github.io";
+      return { owner: owner, repo: repo };
+    }
+
+    var target = deriveOwnerRepo();
+    var androidBtn = document.getElementById("androidBtn");
+    var windowsBtn = document.getElementById("windowsBtn");
+    var status = document.getElementById("linkStatus");
+
+    if (target) {
+      var base = "https://github.com/" + target.owner + "/" + target.repo +
+                 "/releases/latest/download/";
+      androidBtn.href = base + "AtharMed.apk";
+      windowsBtn.href = base + "AtharMed.exe";
+    } else {
+      // معاينة محلية قبل النشر: الأزرار ظاهرة لكن روابط الإصدارات تُفعَّل بعد النشر
+      androidBtn.setAttribute("aria-disabled", "true");
+      windowsBtn.setAttribute("aria-disabled", "true");
+      status.textContent = "روابط تحميل أندرويد وويندوز تُفعَّل تلقائياً بعد النشر على GitHub Pages.";
+    }
+  })();
+</script>
+</body>
+</html>
